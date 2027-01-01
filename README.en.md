@@ -80,6 +80,10 @@ Features:
 
 小清墨, WinDF (Studio Lead), Karlmayer, 名字好难取, 老干白, 不言而喻, Slingerspir, Creepy_Nightmares, 竹影清风, MINT.
 
+## Official account
+
+- **[Official Bilibili account](https://space.bilibili.com/3546976190728987)** — https://space.bilibili.com/3546976190728987
+
 ---
 
 Official site: https://www.newera2625.top/

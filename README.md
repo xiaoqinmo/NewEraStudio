@@ -80,6 +80,10 @@ Windows 系统管理工具
 
 小清墨、WinDF（室长）、Karlmayer、名字好难取、老干白、不言而喻、Slingerspir、Creepy_Nightmares、竹影清风、MINT。
 
+## 官方账号
+
+- **[哔哩哔哩官方账号](https://space.bilibili.com/3546976190728987)** — https://space.bilibili.com/3546976190728987
+
 ---
 
 官网：https://www.newera2625.top/
