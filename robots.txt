@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiaoqinmo.github.io/NewEraStudio/sitemap.xml
