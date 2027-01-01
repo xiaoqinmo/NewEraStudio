@@ -4,7 +4,8 @@
 
 新启年工作室（NewEra Studio，简称 NES）是一个面向公益性质的技术工作室，代表产品有免费开放的 NEmanager、EduGuard、SevenEndpoint（作者：Karlmayer）三款自研产品，以及 11 个公益站点。我们开发软件与开放互联网基础服务，让开发者与个人用户都能便捷地使用数字技术。项目涵盖系统工具、终端安全和在线服务。
 
-站点链接：https://nes.newera2625.top/
+官网：https://www.newera2625.top/
+介绍页：https://nes.newera2625.top/
 
 ## 公益站点
 

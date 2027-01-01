@@ -4,7 +4,8 @@
 
 NewEra Studio (NES) is a non-profit technology studio. Its free, self-developed products include NEmanager, EduGuard, and SevenEndpoint (author: Karlmayer). The studio also runs 11 public-interest sites alongside its software work. We build software and open internet infrastructure so developers and individuals can use digital technology without unnecessary barriers. Our projects cover system utilities, endpoint security, and online services.
 
-Site URL: https://nes.newera2625.top/
+Official site: https://www.newera2625.top/
+About page: https://nes.newera2625.top/
 
 ## Public-interest sites
 
