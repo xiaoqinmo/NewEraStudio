@@ -57,7 +57,7 @@ Features:
 - Visual console — dashboard, alerts, block records, and live events in one place
 - Lightweight — low resource usage with ongoing updates
 
-- Download: https://alist.newera2625.top/d/guangya/SevenEndpoint/SevenEndpoint_standard.msi
+- [Download](https://alist.newera2625.top/d/guangya/SevenEndpoint/SevenEndpoint_standard.msi)
 - GitHub: https://github.com/Pexaccount/SevenEndpointSecurity
 - Official site: https://sevenep.newera2625.top
 
@@ -76,7 +76,7 @@ Features:
 - Motion detection — capture key clips automatically using configurable intensity thresholds
 - Storage management — see storage usage, recording policy, and recent events
 
-- Download: https://gh-proxy.org/https://github.com/WinDF-NES/EduGuard/releases/download/v1.0.1/EduGuard_update_1.0.1.zip
+- [Download](https://gh-proxy.org/https://github.com/WinDF-NES/EduGuard/releases/download/v1.0.1/EduGuard_update_1.0.1.zip)
 - GitHub: https://github.com/WinDF-NES/EduGuard
 
 ### NEmanager
@@ -93,7 +93,7 @@ Features:
 - Maintained releases v2.1 / v3.1
 - One-click system management
 
-- Download: https://gh-proxy.org/https://github.com/max257026-svg/NE-Manager/releases/download/v3.1/NE-Manager-v3.1.zip
+- [Download](https://gh-proxy.org/https://github.com/max257026-svg/NE-Manager/releases/download/v3.1/NE-Manager-v3.1.zip)
 - GitHub: https://github.com/max257026-svg/NE-Manager
 
 ## Team

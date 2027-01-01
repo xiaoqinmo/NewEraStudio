@@ -57,7 +57,7 @@ SevenEndpointSecurity 是新启年工作室自研的终端安全软件，坚持�
 - 可视化控制台 - 仪表盘、威胁告警、拦截记录与事件流一目了然
 - 轻量高效 - 低占用运行，持续迭代
 
-- 立即下载：https://alist.newera2625.top/d/guangya/SevenEndpoint/SevenEndpoint_standard.msi
+- [立即下载](https://alist.newera2625.top/d/guangya/SevenEndpoint/SevenEndpoint_standard.msi)
 - GitHub：https://github.com/Pexaccount/SevenEndpointSecurity
 - 产品官网：https://sevenep.newera2625.top
 
@@ -76,7 +76,7 @@ SevenEndpointSecurity 是新启年工作室自研的终端安全软件，坚持�
 - 画面变动检测 - 按变动强度阈值自动捕捉关键片段
 - 存储管理 - 存储占用、录制策略与最近事件一目了然
 
-- 立即下载：https://gh-proxy.org/https://github.com/WinDF-NES/EduGuard/releases/download/v1.0.1/EduGuard_update_1.0.1.zip
+- [立即下载](https://gh-proxy.org/https://github.com/WinDF-NES/EduGuard/releases/download/v1.0.1/EduGuard_update_1.0.1.zip)
 - GitHub：https://github.com/WinDF-NES/EduGuard
 
 ### NEmanager
@@ -93,7 +93,7 @@ Windows 系统管理工具
 - v2.1 / v3.1 持续维护更新
 - 一键系统管理
 
-- 立即下载：https://gh-proxy.org/https://github.com/max257026-svg/NE-Manager/releases/download/v3.1/NE-Manager-v3.1.zip
+- [立即下载](https://gh-proxy.org/https://github.com/max257026-svg/NE-Manager/releases/download/v3.1/NE-Manager-v3.1.zip)
 - GitHub：https://github.com/max257026-svg/NE-Manager
 
 ## 团队成员
