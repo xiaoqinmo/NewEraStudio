@@ -38,6 +38,6 @@ SevenEndpointSecurity 是新启年工作室自研的终端安全软件，坚持�
 ## 团队成员
 小清墨、WinDF（室长）、Karlmayer、名字好难取、老干白、不言而喻、Slingerspir、Creepy_Nightmares、竹影清风、MINT。
 
-页面：https://xiaoqinmo.github.io/NewEraStudio/
-英文页面：https://xiaoqinmo.github.io/NewEraStudio/en/
+页面：https://nes.newera2625.top/
+英文页面：https://nes.newera2625.top/en/
 GitHub 仓库：https://github.com/xiaoqinmo/NewEraStudio

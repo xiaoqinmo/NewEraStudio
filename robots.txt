@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://xiaoqinmo.github.io/NewEraStudio/sitemap.xml
+Sitemap: https://nes.newera2625.top/sitemap.xml
